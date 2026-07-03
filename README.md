@@ -72,7 +72,7 @@ code-reviewer/
 └── README.md
 Installation
 Clone the Repository
-git clone https://github.com/your-username/code-reviewer.git
+git clone https://github.com/codesonali/code-reviewer.git
 cd code-reviewer
 Frontend Setup
 cd frontend
