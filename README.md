@@ -1,125 +1,383 @@
-AI-Powered Code Reviewer
+# 🚀 AI-Powered Code Reviewer
 
-An intelligent web application that analyzes source code and provides AI-generated feedback on code quality, bugs, syntax issues, optimization opportunities, and algorithm complexity. Built using React, Node.js, Express, and OpenRouter API.
+An AI-powered full-stack SaaS application that analyzes source code, detects potential issues, suggests improvements, and generates optimized code using **Llama 3.1 (OpenRouter API)**. The platform supports secure user authentication with **Google OAuth** and **JWT**, provides **guest access**, and stores review history for authenticated users.
 
-Live Demo
+## 🌐 Live Demo
 
-🔗 Project Link: https://code-reviewer-ten-eosin.vercel.app/
+🔗 **Live Application:** https://your-live-link.netlify.app
 
-Features
-Multi-language code analysis (Java, Python, C++)
-AI-powered code reviews
-Syntax issue detection
-Bug identification and suggestions
-Code quality improvements
-Time Complexity (Big-O) analysis
-Space Complexity evaluation
-Optimized code recommendations
-Syntax highlighting for better readability
-Clean and responsive user interface
-Real-time review generation
-Tech Stack
-Frontend
-React.js
-Vite
-JavaScript
-Axios
-React Markdown
-PrismJS
-HTML5
-CSS3
-Backend
-Node.js
-Express.js
-REST APIs
-AI Integration
-OpenRouter API
-Large Language Models (LLMs)
-Prompt Engineering
-Deployment
-Vercel
-GitHub
-How It Works
-Select a programming language.
-Paste or write code in the editor.
-Submit the code for analysis.
-The backend sends the code to an AI model through OpenRouter API.
-The AI reviews the code and generates:
-Syntax analysis
-Bug detection
-Improvement suggestions
-Time complexity analysis
-Space complexity analysis
-Optimized code recommendations
-Results are displayed in a structured and readable format.
-Project Structure
-code-reviewer/
+## 📸 Screenshots
+
+> Add screenshots of your application here.
+
+- Login Page
+- Code Editor
+- AI Review Result
+- Review History
+
+---
+
+# ✨ Features
+
+- 🤖 AI-powered code review using Llama 3.1
+- 💡 Optimized code suggestions
+- 🐞 Bug detection and improvement recommendations
+- 🔐 JWT Authentication
+- 🔑 Google OAuth Login
+- 👤 Guest Mode (No Login Required)
+- 📜 Review History (Authenticated Users)
+- 💻 Monaco Code Editor
+- 🌙 Modern Responsive UI
+- ⚡ Fast REST API Communication
+- ☁️ Cloud Deployment
+
+---
+
+# 🏗️ Project Architecture
+
+```
+                   User
+                     │
+                     ▼
+            React Frontend
+                     │
+             Axios REST API
+                     │
+                     ▼
+          Node.js + Express Backend
+           │                   │
+           │                   │
+           ▼                   ▼
+     MongoDB Atlas       OpenRouter API
+     (User & History)      (Llama 3.1)
+```
+
+---
+
+# 🛠 Tech Stack
+
+## Frontend
+
+- React.js
+- Vite
+- Tailwind CSS
+- Axios
+- Monaco Editor
+- Lucide React
+- Framer Motion
+
+## Backend
+
+- Node.js
+- Express.js
+- Passport.js
+- Google OAuth 2.0
+- JWT Authentication
+- Axios
+- dotenv
+
+## Database
+
+- MongoDB Atlas
+- Mongoose
+
+## AI Integration
+
+- OpenRouter API
+- Llama 3.1
+
+## Deployment
+
+- Frontend → Netlify / Vercel
+- Backend → Render
+- Database → MongoDB Atlas
+
+---
+
+# 📂 Folder Structure
+
+```
+AI-Code-Reviewer
 │
-├── frontend/
-│   ├── src/
-│   │   ├── components/
-│   │   ├── pages/
-│   │   ├── services/
-│   │   └── App.jsx
-│   └── package.json
+├── frontend
+│   ├── src
+│   │   ├── pages
+│   │   ├── components
+│   │   ├── App.jsx
+│   │   └── main.jsx
+│   ├── package.json
+│   └── vite.config.js
 │
-├── backend/
-│   ├── routes/
-│   ├── controllers/
+├── backend
+│   ├── middleware
+│   ├── models
 │   ├── server.js
-│   └── package.json
+│   ├── package.json
+│   └── .env
 │
 └── README.md
-Installation
-Clone the Repository
-git clone https://github.com/codesonali/code-reviewer.git
-cd code-reviewer
-Frontend Setup
-cd frontend
-npm install
-npm run dev
-Backend Setup
+```
+
+---
+
+# ⚙️ Installation
+
+## Clone Repository
+
+```bash
+git clone https://github.com/yourusername/your-repository.git
+```
+
+---
+
+## Backend Setup
+
+```bash
 cd backend
 npm install
-npm start
+```
+
+Create `.env`
+
+```env
+MONGO_URI=your_mongodb_uri
+
+JWT_SECRET=your_secret
+
+OPENROUTER_API_KEY=your_openrouter_api_key
+
+GOOGLE_CLIENT_ID=your_google_client_id
+
+GOOGLE_CLIENT_SECRET=your_google_client_secret
+
+CLIENT_URL=http://localhost:5173
+```
+
+Start Backend
+
+```bash
+node server.js
+```
+
+---
+
+## Frontend Setup
+
+```bash
+cd frontend
+npm install
+```
+
+Create `.env`
+
+```env
+VITE_API_URL=http://localhost:5000
+```
+
+Start Frontend
+
+```bash
+npm run dev
+```
+
+---
+
+# 🚀 Deployment
+
+## Backend (Render)
+
 Environment Variables
 
-Create a .env file in the backend directory:
+```env
+MONGO_URI=
+JWT_SECRET=
+OPENROUTER_API_KEY=
+GOOGLE_CLIENT_ID=
+GOOGLE_CLIENT_SECRET=
+CLIENT_URL=https://your-frontend-url.netlify.app
+```
 
-OPENROUTER_API_KEY=your_api_key_here
-PORT=5000
-Example Review Output
-✓ Syntax Analysis
-✓ Bug Detection
-✓ Code Quality Suggestions
-✓ Time Complexity: O(n)
-✓ Space Complexity: O(1)
-✓ Optimized Solution
-Future Enhancements
-User authentication
-Review history
-Download review reports
-Code similarity detection
-ATS-style coding score
-Dark/Light theme toggle
-Additional language support
-Local AI model integration using Ollama
-Performance analytics dashboard
-Learning Outcomes
-Full Stack Web Development
-REST API Integration
-AI Application Development
-Prompt Engineering
-React State Management
-Backend Development with Express
-API Security and Environment Variables
-Deployment and Production Hosting
-Author
+---
 
-Sonali Srivastava
+## Frontend (Netlify/Vercel)
 
-B.Tech CSE Student
-Web Development & DSA Enthusiast
-License
+Environment Variable
 
-This project is open-source and available under the MIT License.
+```env
+VITE_API_URL=https://your-backend.onrender.com
+```
+
+---
+
+# 🔑 Authentication Flow
+
+```
+User
+
+↓
+
+Google Login
+
+↓
+
+Google OAuth
+
+↓
+
+Backend Verification
+
+↓
+
+JWT Token Generated
+
+↓
+
+Stored in LocalStorage
+
+↓
+
+Authenticated Requests
+
+↓
+
+User History
+```
+
+---
+
+# 👤 Guest Flow
+
+```
+Guest
+
+↓
+
+Review Code
+
+↓
+
+No Authentication
+
+↓
+
+History Not Saved
+```
+
+---
+
+# 🤖 AI Review Workflow
+
+```
+User Writes Code
+
+↓
+
+React Frontend
+
+↓
+
+Axios POST Request
+
+↓
+
+Express Backend
+
+↓
+
+OpenRouter API
+
+↓
+
+Llama 3.1
+
+↓
+
+JSON Response
+
+↓
+
+Frontend Displays
+
+• Summary
+• Suggestions
+• Optimized Code
+```
+
+---
+
+# 📡 REST APIs
+
+| Method | Endpoint | Description |
+|---------|----------|-------------|
+| POST | `/api/login` | User Login |
+| POST | `/api/register` | User Registration |
+| POST | `/api/review` | AI Code Review |
+| GET | `/api/history` | Fetch Review History |
+| GET | `/auth/google` | Google Login |
+| GET | `/auth/google/callback` | OAuth Callback |
+
+---
+
+# 🗄 Database Schema
+
+## User
+
+```javascript
+{
+ email,
+ password,
+ googleId,
+ createdAt
+}
+```
+
+## History
+
+```javascript
+{
+ userId,
+ code,
+ result,
+ createdAt
+}
+```
+
+---
+
+# 🚀 Challenges Solved
+
+- Google OAuth Redirect URI mismatch
+- MongoDB Atlas IP Access configuration
+- Environment variable management
+- CORS issues
+- Render deployment debugging
+- Linux case-sensitive import issues
+- OpenRouter JSON parsing
+- Authentication & Authorization
+
+---
+
+# 🔮 Future Enhancements
+
+- Multiple AI Models
+- AI Chat Assistant
+- Team Collaboration
+- Code Comparison
+- PDF Export
+- Syntax Highlighting Improvements
+- Subscription Plans
+- Analytics Dashboard
+
+---
+
+# 💼 Resume Highlights
+
+- Developed a full-stack AI-powered Code Reviewer using React.js, Node.js, Express.js, MongoDB, and Mongoose.
+- Integrated Llama 3.1 via OpenRouter API to provide automated code analysis, bug detection, and optimization suggestions.
+- Implemented JWT Authentication, Google OAuth, REST APIs, and cloud deployment on Render and Netlify/Vercel.
+
+---
+
+
+
+---
