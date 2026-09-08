@@ -22,7 +22,7 @@ export default function Login({ setToken, setIsGuest }) {
   };
 
   const handleGuest = () => {
-  setIsGuest(true); // 🔥 THIS FIXES BLACK SCREEN
+  setIsGuest(true); //  THIS FIXES BLACK SCREEN
 };
 
   return (
@@ -59,7 +59,7 @@ export default function Login({ setToken, setIsGuest }) {
           Continue with Google
         </a>
 
-        {/* 👤 Guest Mode */}
+        {/*  Guest Mode */}
         <button
           onClick={handleGuest}
           className="w-full bg-gray-700 py-2 rounded hover:bg-gray-600"
