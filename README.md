@@ -125,7 +125,7 @@ AI-Code-Reviewer
 ## Clone Repository
 
 ```bash
-git clone https://github.com/yourusername/your-repository.git
+git clone https://github.com/codesonali/code-reviewer
 ```
 
 ---
@@ -201,11 +201,7 @@ CLIENT_URL=https://your-frontend-url.netlify.app
 
 ## Frontend (Netlify/Vercel)
 
-Environment Variable
 
-```env
-VITE_API_URL=https://your-backend.onrender.com
-```
 
 ---
 
