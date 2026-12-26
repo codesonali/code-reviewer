@@ -4,7 +4,7 @@ An AI-powered full-stack SaaS application that analyzes source code, detects pot
 
 ## 🌐 Live Demo
 
-🔗 **Live Application:** https://your-live-link.netlify.app
+🔗 **Live Application:** https://code-reviewer-ten-eosin.vercel.app
 
 ## 📸 Screenshots
 
